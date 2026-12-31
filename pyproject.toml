@@ -1,0 +1,14 @@
+[project]
+name = "ErisPulse-UnifiedBlacklist"
+version = "1.1.0"
+description = "ErisPulse 云湖统一黑名单 专用接口模块"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [ { name = "Teddyxiongtdx", email = "3311291660@qq.com" } ]
+dependencies = [
+    "ErisPulse"
+]
+
+[project.entry-points]
+"erispulse.module" = { "UnifiedBlacklist" = "ErisPulse_UnifiedBlacklist:Main"}
